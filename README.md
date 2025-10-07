@@ -91,8 +91,8 @@
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/aniketchawardol/codesync.git
-   cd codesync
+   git clone https://github.com/hemanth4646k/code_sync.git
+   cd code_sync
    ```
 
 2. Install dependencies
