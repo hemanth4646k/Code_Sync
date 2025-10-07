@@ -169,6 +169,8 @@ Made with ❤️ by the CodeSathi Team
 ## 👥 Contributors  
 
 <div align="center">
+• Hemanth sai Somaraju
+<br>  
 • Aniket Chawardol
 <br>
 • Suyash Patil
